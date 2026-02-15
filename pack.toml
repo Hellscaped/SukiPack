@@ -1,0 +1,13 @@
+name = "BitchesVillages"
+author = "Sukiselkie (brought to Packwiz by Hellscaped)"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "094b4c28435f0bcef8e94243ba419da763f539e6df451eb33c3d37b1dfc623ba"
+
+[versions]
+fabric = "0.18.4"
+minecraft = "1.21.11"

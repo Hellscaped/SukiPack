@@ -1,0 +1,8 @@
+name = "sukimod"
+filename = "sukimod-1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Hellscaped/SukiMod/releases/download/1.0/sukimod-1.0.jar"
+hash-format = "sha256"
+hash = "f9eeef72c3782c51399a4c8fa5c657551b8d5f58df2a802e6a6c72bfbe750ce1"
