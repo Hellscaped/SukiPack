@@ -1,4 +1,4 @@
-name = "sukimod"
+name = "SukiMod"
 filename = "sukimod-1.1.jar"
 side = "both"
 
@@ -6,3 +6,10 @@ side = "both"
 url = "https://github.com/Hellscaped/SukiMod/releases/download/1.1/sukimod-1.1.jar"
 hash-format = "sha256"
 hash = "529698b02465f1a495c66d352b9d869e727cae7b393b9c5bbf8b8fed5dc90204"
+
+[update]
+[update.github]
+branch = "master"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "Hellscaped/SukiMod"
+tag = "1.1"
