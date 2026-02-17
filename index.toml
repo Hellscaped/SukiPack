@@ -102,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/sukimod.pw.toml"
-hash = "63980d567a13b359a160fd20d33cf82a1b4c4c1da1eda2062e5ce9cbcdff504c"
+hash = "8ff38356c9032371d7addf248a20351093150a6eeca58613ffc52f12b86b10aa"
 metafile = true
 
 [[files]]
