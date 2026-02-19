@@ -91,6 +91,11 @@ hash = "bfed1269a7df386ccec63da05c3919fd52eae74fac1fe5b50c767fd26fa7d34e"
 metafile = true
 
 [[files]]
+file = "mods/lootr.pw.toml"
+hash = "f318ac7cf58d3a90b2a5b5dc75e56030a7a046e90a99d76d2f3a3f12dcd9ecd5"
+metafile = true
+
+[[files]]
 file = "mods/netherportalfix.pw.toml"
 hash = "93e5023b9b45c297a69ee769941b4c6a7f65eeb3f2baa569ad52f3d5aa8de398"
 metafile = true
