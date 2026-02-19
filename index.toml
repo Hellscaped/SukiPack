@@ -16,6 +16,11 @@ hash = "a4fa394020116893d1d6bbea9ef304fe3fea55348c81a7cd62de3ccba55adadd"
 metafile = true
 
 [[files]]
+file = "mods/cardinal-components-api.pw.toml"
+hash = "56801c8c848bb2bc6bd6cf5c81ac3eb5b14d2e8be53aa11358e07bd3babf3b78"
+metafile = true
+
+[[files]]
 file = "mods/chunky.pw.toml"
 hash = "eaa52d6ff1bcb539956d50626085d9185eca346fabcf6b3c176c53192b9958ec"
 metafile = true
@@ -46,6 +51,11 @@ hash = "669858bccb4357cf18fd7e6b479cf68589775cdef085731da0ee92d6414fa087"
 metafile = true
 
 [[files]]
+file = "mods/display-delight-fabric.pw.toml"
+hash = "931f7861690264e2def986b2e4c7fd510e7c7e86e2d53f51ea337d8ad8c71d0d"
+metafile = true
+
+[[files]]
 file = "mods/double-doors.pw.toml"
 hash = "f2df7f4675bf3d2a5c3113521c836c9df3c8933ce63e0b988c25c5d91b0b379d"
 metafile = true
@@ -61,8 +71,18 @@ hash = "45abf05e1cc90006aeb65e4e1bbe97da5a1984f547ea8028a077dae68af0ac11"
 metafile = true
 
 [[files]]
+file = "mods/farmers-delight-refabricated.pw.toml"
+hash = "5b36a2ae49e7f9d8d880a9bbb32acaab788f7a436237edb6ea13a3c4b0af4601"
+metafile = true
+
+[[files]]
 file = "mods/invisible-frames-mod.pw.toml"
 hash = "a32b6a52f95718610b1bbf9e52979f633374faa57b8e068691e21d02ede39c22"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "fce2b731ee4e4884f17248e9acfa591fa28e9b1f786272175b8b653aa9e6904b"
 metafile = true
 
 [[files]]
@@ -86,11 +106,6 @@ hash = "467eadd218b315067bd37e3af44d7719f77045cd6d3059bbf89e2ee7ce6b8e4f"
 metafile = true
 
 [[files]]
-file = "mods/rei.pw.toml"
-hash = "a62d7893eae9d5713dbe9c844b2bb9eba53157743c47b6e8abcbdd9075264cc9"
-metafile = true
-
-[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "c064e431015fe06786c17e18b8cfc28751a994e2ee251a357c0043a72f649403"
 metafile = true
@@ -111,8 +126,18 @@ hash = "0db01c3a00fa869d75551efdd90a227b942f6ab8339426b956297072226341d6"
 metafile = true
 
 [[files]]
+file = "mods/tool-trims-mod.pw.toml"
+hash = "aa3c085b2473a85e7f4f523ee9f0056ea75c758e52ad19cd93db8f57606f3859"
+metafile = true
+
+[[files]]
 file = "mods/trade-cycling.pw.toml"
 hash = "f5862523110dc5abda04f78f9810e79fb81b0f4e827777ffc93df9fb991d00fe"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "8ae1e40f03712b8fbaa828861b1c6769b5da99f638774791fcc8fe4f7256c125"
 metafile = true
 
 [[files]]

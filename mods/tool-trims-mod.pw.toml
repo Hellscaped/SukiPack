@@ -1,0 +1,13 @@
+name = "Tool Trims Mod"
+filename = "tooltrims-1.3.0+mc1.21.11-beta1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GqdixiwC/versions/eLXE7Uxv/tooltrims-1.3.0%2Bmc1.21.11-beta1.jar"
+hash-format = "sha512"
+hash = "8df22b9727dfce6d9ef7ed37b6593fab4a75adb984fb80523a2891b76179c0822ac68bdb4d4abdfe0bdfc46fc86a387f5575e1a77757a2a70e626db06036b79d"
+
+[update]
+[update.modrinth]
+mod-id = "GqdixiwC"
+version = "eLXE7Uxv"
